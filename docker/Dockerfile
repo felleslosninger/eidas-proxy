@@ -1,4 +1,4 @@
-FROM  maven:3.9.6-eclipse-temurin-17 as builder
+FROM  maven:3.10.2-eclipse-temurin-27 as builder
 
 WORKDIR /data
 
